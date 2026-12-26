@@ -26,6 +26,11 @@ public class Main {
             try{new AlertController().tick(LocalDateTime.now());}catch(Exception e){e.printStackTrace();}
         },0,2,TimeUnit.SECONDS);
         server.start();
+        if(Boolean.getBoolean("browse") && java.awt.Desktop.isDesktopSupported()){
+            try {java.awt.Desktop.getDesktop().browse(new URI("http://127.0.0.1:"+server.getAddress().getPort()+"/"));}
+            catch(Exception e){System.err.println("Open the local address below in your browser.");}
+        }
         System.out.println("HOLM running at http://127.0.0.1:"+server.getAddress().getPort()+" / Ctrl+C to stop");
     }
 }
+

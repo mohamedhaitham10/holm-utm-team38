@@ -145,8 +145,8 @@ async function run(act,id,values={}){
    if(!paused||act==='map')state=await api('state');
    map();
  }
- if(['form','submit','details','revise','list','map'].includes(act))window.scrollTo(0,0);
- }catch(e){note(e.message,true)}finally{busy=false}
+ if(['form','submit','details','revise','list','map','NORMAL','ack','confirm','resolve','OFF','SILENT'].includes(act))window.scrollTo(0,0);
+ }catch(e){note(e.message,true);window.scrollTo(0,0)}finally{busy=false}
 }
 document.addEventListener('click',e=>{let t=e.target.closest('[data-act]');if(t)run(t.dataset.act,Number(t.dataset.id))});
 $('role').onchange=e=>run(e.target.value==='operator'?'list':'map');
@@ -167,3 +167,4 @@ async function boot(){
  },2000)
 }
 boot().catch(e=>note(e.message,true));
+

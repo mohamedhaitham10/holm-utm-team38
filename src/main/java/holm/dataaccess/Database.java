@@ -68,7 +68,11 @@ public final class Database {
     }
     public static void initializeDemo() throws Exception {
         try(var rs=connection.getMetaData().getTables(connection.getCatalog(),null,"%",new String[]{"TABLE","BASE TABLE"})){
-            while(rs.next())if("FLIGHT_PLAN".equalsIgnoreCase(rs.getString("TABLE_NAME")))return;
+            while(rs.next())if("FLIGHT_PLAN".equalsIgnoreCase(rs.getString("TABLE_NAME"))){
+                change("CREATE TABLE IF NOT EXISTS DEMO_FEED(plan_id INT PRIMARY KEY, feed_mode VARCHAR(12) NOT NULL, FOREIGN KEY(plan_id) REFERENCES FLIGHT_PLAN(plan_id))");
+                connection.commit();
+                return;
+            }
         }
         for(String file:List.of("/schema.sql","/demo.sql")){
             try(var stream=Database.class.getResourceAsStream(file)){
@@ -80,3 +84,4 @@ public final class Database {
         connection.commit();
     }
 }
+
