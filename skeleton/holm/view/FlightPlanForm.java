@@ -16,15 +16,12 @@ public class FlightPlanForm {
     private FlightPlanDetailsView detailsView;
 
     public void submitFlightPlan() {
-        // TODO implement here
     }
 
     public void openForRevision(int planId) {
-        // TODO implement here
     }
 
     public void displayPlanForRevision(FlightPlan plan) {
-        // TODO implement here
     }
 
 }

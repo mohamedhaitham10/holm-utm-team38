@@ -14,7 +14,7 @@ public class Conflict {
     private double verticalDistance;
     private String resolutionAction;
     private FlightPlan[] plans;
-    // Closest horizontal approach during the shared time interval of two constant-altitude legs.
+
     private static Waypoint at(Waypoint a,Waypoint b,LocalDateTime t) {
         return a.interpolate(b,(double)Duration.between(a.getExpectedTime(),t).getSeconds()/
             Duration.between(a.getExpectedTime(),b.getExpectedTime()).getSeconds());

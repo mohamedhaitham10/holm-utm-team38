@@ -11,7 +11,6 @@ public class IncidentDA {
     }
 
     public int saveIncident(Incident incident) {
-        // TODO implement here
         return 0;
     }
 

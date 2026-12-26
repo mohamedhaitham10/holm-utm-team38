@@ -17,7 +17,6 @@ public class PositionReport {
     private double altitude;
 
     public boolean isSilent(LocalDateTime now) {
-        // TODO implement here
         return false;
     }
 

@@ -17,7 +17,7 @@ public final class Database {
     public static synchronized void close() throws SQLException {
         if(connection!=null)connection.close();
     }
-    // Each controller command is atomic. Calls share one connection in this single-process demo.
+
     public static synchronized <T> T transaction(Supplier<T> work) {
         try {
             T value=work.get();

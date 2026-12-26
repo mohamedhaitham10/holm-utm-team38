@@ -1,4 +1,3 @@
-// Run with Node, Playwright and a local Chromium installation after compiling the Java classes.
 const {chromium}=require("playwright");
 const {spawn}=require("node:child_process");
 const assert=require("node:assert/strict");
@@ -16,7 +15,12 @@ const server=spawn("java",["-Dport=18738","-cp",cp,"holm.Main"],{
   page.setDefaultTimeout(7500);
   const errors=[];
   page.on("pageerror",e=>errors.push(e.message));
-  const act=a=>page.locator('[data-act="'+a+'"]').first().click();
+  const ready=()=>page.waitForFunction(()=>!busy);
+  const act=async a=>{
+    await ready();
+    await page.locator('[data-act="'+a+'"]').first().click();
+    await ready();
+  };
   const wait=t=>page.getByText(t,{exact:true}).first().waitFor();
   await page.goto("http://127.0.0.1:18738/");
   await page.locator("#plan").waitFor();
@@ -42,6 +46,7 @@ const server=spawn("java",["-Dport=18738","-cp",cp,"holm.Main"],{
   await act("ack");await act("land");
   await page.locator('button[value=land]').click();
   await page.getByText(/Landing ordered. Incident/).waitFor();
+  await ready();
   await act("all");
   await wait("RESOLVED");
   await page.selectOption("#role","operator");

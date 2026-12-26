@@ -6,7 +6,9 @@ UC-06 submits and revises flight plans. UC-13 monitors simulated aircraft, recor
 **Scope.** This project covers the two supplied StarUML realizations. A consolidated design model for the twelve selected use cases is still required for final team-wide consistency. The Part I report is outside this package. AI assistance was used for implementation and tests under the student-reported verbal exception. The initial skeleton is conventional StarUML Java generator output.
 
 ## Run
-* In the separate Windows demo, extract the entire folder to a writable location. Double-click Run.cmd and leave its console open. Test.cmd runs the isolated checks. This standalone build includes Java and an H2 driver.
+* The full Windows x64 ZIP includes HOLM.jar, the H2 driver and a Java runtime. Extract all files before launching. The JAR embeds schema.sql, demo.sql, index.html, app.js and style.css from src/main/resources. Run Build.cmd with a JDK 17+ after changing code or resources.
+* FlightPlanRequest belongs to holm.domain.entity. FlightPlanController accepts this object when an operator submits a plan.
+* In this Windows bundle, extract the entire folder to a writable location. Double-click Run.cmd and leave its console open. Test.cmd runs the isolated checks. This standalone build includes Java and an H2 driver.
 * From a **source checkout on Windows**, install a JDK 17 or newer and run Run.cmd. Build.cmd downloads the pinned H2 driver from Maven Central on the first build and checks its checksum. Test.cmd runs the integration suite.
 * With a JDK and Maven on any platform run `mvn compile exec:java` in the repository root. Maven fetches the dependencies.
 * Open [HOLM](http://127.0.0.1:8738/) if the browser did not open. Stop the console with Ctrl+C. Only one server should use the file at a time. The local database is data/holm.mv.db. Use an empty working directory or an isolated new copy for a fresh demo. Avoid deleting an existing database.
@@ -22,7 +24,7 @@ UC-06 submits and revises flight plans. UC-13 monitors simulated aircraft, recor
 | Area | Evidence |
 | --- | --- |
 | Model | [Editable StarUML file](model/HOLM_D5.mdj) and its holm package |
-| Transformation | [Raw output](skeleton/holm), [headless host](tools/generate.cjs) and [StarUML Java 0.9.7](tools/staruml) |
+| Transformation | [Generated skeleton](skeleton/holm), [headless host](tools/generate.cjs) and [StarUML Java 0.9.7](tools/staruml) |
 | UI-01 / UI-03 | FlightPlanForm, FlightPlanDetailsView, WebView and the browser files in src/main/resources |
 | UI-04 / UI-05 | AlertPanel, live map, simulator and confirmation dialog |
 | Domain | [Controllers](src/main/java/holm/domain/controller) and [entities](src/main/java/holm/domain/entity) |
@@ -32,7 +34,7 @@ UC-06 submits and revises flight plans. UC-13 monitors simulated aircraft, recor
 | Tracking | [Team timeline](https://students-team-u41h17ww.atlassian.net/jira/software/projects/HOLM/boards/3/timeline) |
 
 ### Reproduce the transformation
-With Node.js run `node tools/generate.cjs out/new-skeleton` from the root, choosing a fresh destination. The host loads the StarUML model, resolves IDs and supplies the subset of StarUML's model and repository API used by the bundled official generator. It treats unspecified reverse ends as non-navigable. The extension generates the raw source snapshot. It was invoked headlessly, without a GUI export. Source of the MIT-licensed extension is [staruml/staruml-java](https://github.com/staruml/staruml-java). Its headers are retained.
+With Node.js run `node tools/generate.cjs out/new-skeleton` from the root, choosing a fresh destination. The host loads the StarUML model, resolves IDs and supplies the subset of StarUML's model and repository API used by the bundled official generator. It treats unspecified reverse ends as non-navigable. The extension generates the skeleton. It was invoked headlessly, without a GUI export. Source of the MIT-licensed extension is [staruml/staruml-java](https://github.com/staruml/staruml-java). The copyright and permission notice is in tools/staruml/LICENSE.txt. This copy suppresses generated comments and TODO placeholders.
 
 The snapshot deliberately retains plugin defaults including stub returns and incomplete cross-package imports. Compile only src/main/java. The implementation fixes imports, adds accessors, supplies method bodies, and adds HTTP, transaction and simulation helpers. There are 29 classes, five enumerations and no UML interfaces in this package. Database.Reader is a Java-only callback interface. Run `python tools/verify.py` to compare the model declarations to source. The check covers declared structure and selected dependency boundaries. It cannot prove behavior or check absent use cases.
 

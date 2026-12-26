@@ -1,7 +1,5 @@
 package holm.domain.entity;
 
-import domain.controller.FlightPlanRequest;
-
 import java.io.*;
 import java.util.*;
 
@@ -47,61 +45,48 @@ public class FlightPlan {
     private PositionReport lastReport;
 
     public FlightPlan(FlightPlanRequest request, Drone drone, Pilot pilot, Corridor corridor) {
-        // TODO implement here
     }
 
     public boolean validate(LocalDate today, int pilotLoad) {
-        // TODO implement here
         return false;
     }
 
     public boolean computeRoute(List<NoFlyZone> zones) {
-        // TODO implement here
         return false;
     }
 
     public Conflict findConflict(List<FlightPlan> others) {
-        // TODO implement here
         return null;
     }
 
     public boolean applyNextFix() {
-        // TODO implement here
         return false;
     }
 
     public void replan(String reason) {
-        // TODO implement here
     }
 
     public void flagForReview() {
-        // TODO implement here
     }
 
     public boolean outranks(FlightPlan other) {
-        // TODO implement here
         return false;
     }
 
     public void addReason(String reason) {
-        // TODO implement here
     }
 
     public void approve() {
-        // TODO implement here
     }
 
     public void reject() {
-        // TODO implement here
     }
 
     public Deviation detectDeviation(LocalDateTime now) {
-        // TODO implement here
         return null;
     }
 
     public void closeAfterLanding(LocalDateTime now) {
-        // TODO implement here
     }
 
 }

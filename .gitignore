@@ -10,3 +10,4 @@
 /lib/mysql*.jar
 /lib/h2*.jar
 /runtime/
+/HOLM.jar

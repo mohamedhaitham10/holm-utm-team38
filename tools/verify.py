@@ -1,4 +1,3 @@
-"""Check model names, signatures and navigable association roles against the completed Java source."""
 from pathlib import Path
 import json, re
 

@@ -19,7 +19,6 @@ public class Deviation {
     private FlightPlan plan;
 
     public Deviation(FlightPlan plan, DeviationType type, double distance) {
-        // TODO implement here
     }
 
 }

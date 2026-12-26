@@ -39,7 +39,7 @@ If a proposed flight wins priority, explain how a lower-priority approval can be
 
 **What is the difference between resolve and land?** Resolution after recovery closes the alert only. Confirmed landing closes the flight, adds an incident and closes the alert.
 
-**What did the UML tool actually generate?** The raw Java snapshot contains the structure of the supplied two-case design package. The host ran StarUML’s Java extension. The implementation completed those declarations and added supporting code. The final twelve-use-case model still needs its own comparison.
+**What did the UML tool actually generate?** The generated Java snapshot contains the structure of the supplied two-case design package. The host ran StarUML’s Java extension. The implementation completed those declarations and added supporting code. The final twelve-use-case model still needs its own comparison.
 
 **What would you improve for production?** Use authenticated roles, external telemetry, approved map data, a more complete planner, reliable message delivery and database-level concurrency protection. The classroom demo serializes work in one process.
 

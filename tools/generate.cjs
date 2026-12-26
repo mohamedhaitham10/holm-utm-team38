@@ -1,4 +1,3 @@
-// Headless host for the original StarUML Java extension. Only the holm design model is emitted.
 const fs=require('fs'), path=require('path');
 const project=JSON.parse(fs.readFileSync('model/HOLM_D5.mdj','utf8'));
 const root=project.ownedElements.find(x=>x.name==='holm');

@@ -23,17 +23,14 @@ public class Drone {
     private String remoteIdDevice;
 
     public boolean isMaintained(LocalDate onDate) {
-        // TODO implement here
         return false;
     }
 
     public boolean canCarry(double payload) {
-        // TODO implement here
         return false;
     }
 
     public boolean canFly(double distance) {
-        // TODO implement here
         return false;
     }
 

@@ -14,7 +14,7 @@ public class Waypoint {
     public Waypoint(int seq,double lat,double lon,double alt,LocalDateTime at) {
         seqNo=seq; latitude=lat; longitude=lon; altitude=alt; expectedTime=at;
     }
-    // Local tangent plane for New Cairo. Coordinates are decimal degrees, lengths are metres.
+
     public static double metres(double lat,double lon) { return Math.hypot(lat*111320,lon*96406); }
     public double distance(Waypoint b) { return metres(latitude-b.latitude,longitude-b.longitude); }
     public Waypoint interpolate(Waypoint b,double t) {

@@ -9,7 +9,6 @@ public class NoFlyZoneDA {
     }
 
     public List<NoFlyZone> findActiveZones(LocalDateTime start, LocalDateTime end) {
-        // TODO implement here
         return null;
     }
 

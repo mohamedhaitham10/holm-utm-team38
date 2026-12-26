@@ -3942,221 +3942,6 @@
 									"isFinalSpecialization": false,
 									"isLeaf": false,
 									"isActive": false
-								},
-								{
-									"_type": "UMLClass",
-									"_id": "AAAAAAGir+Xf4++rjt0=",
-									"_parent": {
-										"$ref": "AAAAAAGir+Xf4O69LX0="
-									},
-									"name": "FlightPlanRequest",
-									"visibility": "public",
-									"attributes": [
-										{
-											"_type": "UMLAttribute",
-											"_id": "AAAAAAGir+Xf4++s3TA=",
-											"_parent": {
-												"$ref": "AAAAAAGir+Xf4++rjt0="
-											},
-											"name": "callsign",
-											"visibility": "private",
-											"isStatic": false,
-											"isLeaf": false,
-											"type": "String",
-											"isReadOnly": false,
-											"isOrdered": false,
-											"isUnique": false,
-											"isDerived": false,
-											"aggregation": "none",
-											"isID": false
-										},
-										{
-											"_type": "UMLAttribute",
-											"_id": "AAAAAAGir+Xf4++t2RU=",
-											"_parent": {
-												"$ref": "AAAAAAGir+Xf4++rjt0="
-											},
-											"name": "registrationNumber",
-											"visibility": "private",
-											"isStatic": false,
-											"isLeaf": false,
-											"type": "String",
-											"isReadOnly": false,
-											"isOrdered": false,
-											"isUnique": false,
-											"isDerived": false,
-											"aggregation": "none",
-											"isID": false
-										},
-										{
-											"_type": "UMLAttribute",
-											"_id": "AAAAAAGir+Xf4++ur/k=",
-											"_parent": {
-												"$ref": "AAAAAAGir+Xf4++rjt0="
-											},
-											"name": "pilotLicense",
-											"visibility": "private",
-											"isStatic": false,
-											"isLeaf": false,
-											"type": "String",
-											"isReadOnly": false,
-											"isOrdered": false,
-											"isUnique": false,
-											"isDerived": false,
-											"aggregation": "none",
-											"isID": false
-										},
-										{
-											"_type": "UMLAttribute",
-											"_id": "AAAAAAGir+Xf4++vDb0=",
-											"_parent": {
-												"$ref": "AAAAAAGir+Xf4++rjt0="
-											},
-											"name": "corridorId",
-											"visibility": "private",
-											"isStatic": false,
-											"isLeaf": false,
-											"type": "String",
-											"isReadOnly": false,
-											"isOrdered": false,
-											"isUnique": false,
-											"isDerived": false,
-											"aggregation": "none",
-											"isID": false
-										},
-										{
-											"_type": "UMLAttribute",
-											"_id": "AAAAAAGir+Xf4++w2IE=",
-											"_parent": {
-												"$ref": "AAAAAAGir+Xf4++rjt0="
-											},
-											"name": "missionCategory",
-											"visibility": "private",
-											"isStatic": false,
-											"isLeaf": false,
-											"type": "String",
-											"isReadOnly": false,
-											"isOrdered": false,
-											"isUnique": false,
-											"isDerived": false,
-											"aggregation": "none",
-											"isID": false
-										},
-										{
-											"_type": "UMLAttribute",
-											"_id": "AAAAAAGir+Xf4++xD0o=",
-											"_parent": {
-												"$ref": "AAAAAAGir+Xf4++rjt0="
-											},
-											"name": "operationMode",
-											"visibility": "private",
-											"isStatic": false,
-											"isLeaf": false,
-											"type": "String",
-											"isReadOnly": false,
-											"isOrdered": false,
-											"isUnique": false,
-											"isDerived": false,
-											"aggregation": "none",
-											"isID": false
-										},
-										{
-											"_type": "UMLAttribute",
-											"_id": "AAAAAAGir+Xf4++yC9U=",
-											"_parent": {
-												"$ref": "AAAAAAGir+Xf4++rjt0="
-											},
-											"name": "payloadWeight",
-											"visibility": "private",
-											"isStatic": false,
-											"isLeaf": false,
-											"type": "double",
-											"isReadOnly": false,
-											"isOrdered": false,
-											"isUnique": false,
-											"isDerived": false,
-											"aggregation": "none",
-											"isID": false
-										},
-										{
-											"_type": "UMLAttribute",
-											"_id": "AAAAAAGir+Xf4++zJtU=",
-											"_parent": {
-												"$ref": "AAAAAAGir+Xf4++rjt0="
-											},
-											"name": "maxAltitude",
-											"visibility": "private",
-											"isStatic": false,
-											"isLeaf": false,
-											"type": "double",
-											"isReadOnly": false,
-											"isOrdered": false,
-											"isUnique": false,
-											"isDerived": false,
-											"aggregation": "none",
-											"isID": false
-										},
-										{
-											"_type": "UMLAttribute",
-											"_id": "AAAAAAGir+Xf4++0UcY=",
-											"_parent": {
-												"$ref": "AAAAAAGir+Xf4++rjt0="
-											},
-											"name": "windowStart",
-											"visibility": "private",
-											"isStatic": false,
-											"isLeaf": false,
-											"type": "LocalDateTime",
-											"isReadOnly": false,
-											"isOrdered": false,
-											"isUnique": false,
-											"isDerived": false,
-											"aggregation": "none",
-											"isID": false
-										},
-										{
-											"_type": "UMLAttribute",
-											"_id": "AAAAAAGir+Xf4++19Ic=",
-											"_parent": {
-												"$ref": "AAAAAAGir+Xf4++rjt0="
-											},
-											"name": "windowEnd",
-											"visibility": "private",
-											"isStatic": false,
-											"isLeaf": false,
-											"type": "LocalDateTime",
-											"isReadOnly": false,
-											"isOrdered": false,
-											"isUnique": false,
-											"isDerived": false,
-											"aggregation": "none",
-											"isID": false
-										},
-										{
-											"_type": "UMLAttribute",
-											"_id": "AAAAAAGir+Xf4++22iA=",
-											"_parent": {
-												"$ref": "AAAAAAGir+Xf4++rjt0="
-											},
-											"name": "priorityClass",
-											"visibility": "private",
-											"isStatic": false,
-											"isLeaf": false,
-											"type": {
-												"$ref": "AAAAAAGir+Xf4e7GCZs="
-											},
-											"isReadOnly": false,
-											"isOrdered": false,
-											"isUnique": false,
-											"isDerived": false,
-											"aggregation": "none",
-											"isID": false
-										}
-									],
-									"isAbstract": false,
-									"isFinalSpecialization": false,
-									"isLeaf": false,
-									"isActive": false
 								}
 							],
 							"visibility": "public"
@@ -8119,6 +7904,221 @@
 											"isStatic": false,
 											"isLeaf": false,
 											"type": "String",
+											"isReadOnly": false,
+											"isOrdered": false,
+											"isUnique": false,
+											"isDerived": false,
+											"aggregation": "none",
+											"isID": false
+										}
+									],
+									"isAbstract": false,
+									"isFinalSpecialization": false,
+									"isLeaf": false,
+									"isActive": false
+								},
+								{
+									"_type": "UMLClass",
+									"_id": "AAAAAAGir+Xf4++rjt0=",
+									"_parent": {
+										"$ref": "AAAAAAGir+Xf4O6+J4w="
+									},
+									"name": "FlightPlanRequest",
+									"visibility": "public",
+									"attributes": [
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAAGir+Xf4++s3TA=",
+											"_parent": {
+												"$ref": "AAAAAAGir+Xf4++rjt0="
+											},
+											"name": "callsign",
+											"visibility": "private",
+											"isStatic": false,
+											"isLeaf": false,
+											"type": "String",
+											"isReadOnly": false,
+											"isOrdered": false,
+											"isUnique": false,
+											"isDerived": false,
+											"aggregation": "none",
+											"isID": false
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAAGir+Xf4++t2RU=",
+											"_parent": {
+												"$ref": "AAAAAAGir+Xf4++rjt0="
+											},
+											"name": "registrationNumber",
+											"visibility": "private",
+											"isStatic": false,
+											"isLeaf": false,
+											"type": "String",
+											"isReadOnly": false,
+											"isOrdered": false,
+											"isUnique": false,
+											"isDerived": false,
+											"aggregation": "none",
+											"isID": false
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAAGir+Xf4++ur/k=",
+											"_parent": {
+												"$ref": "AAAAAAGir+Xf4++rjt0="
+											},
+											"name": "pilotLicense",
+											"visibility": "private",
+											"isStatic": false,
+											"isLeaf": false,
+											"type": "String",
+											"isReadOnly": false,
+											"isOrdered": false,
+											"isUnique": false,
+											"isDerived": false,
+											"aggregation": "none",
+											"isID": false
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAAGir+Xf4++vDb0=",
+											"_parent": {
+												"$ref": "AAAAAAGir+Xf4++rjt0="
+											},
+											"name": "corridorId",
+											"visibility": "private",
+											"isStatic": false,
+											"isLeaf": false,
+											"type": "String",
+											"isReadOnly": false,
+											"isOrdered": false,
+											"isUnique": false,
+											"isDerived": false,
+											"aggregation": "none",
+											"isID": false
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAAGir+Xf4++w2IE=",
+											"_parent": {
+												"$ref": "AAAAAAGir+Xf4++rjt0="
+											},
+											"name": "missionCategory",
+											"visibility": "private",
+											"isStatic": false,
+											"isLeaf": false,
+											"type": "String",
+											"isReadOnly": false,
+											"isOrdered": false,
+											"isUnique": false,
+											"isDerived": false,
+											"aggregation": "none",
+											"isID": false
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAAGir+Xf4++xD0o=",
+											"_parent": {
+												"$ref": "AAAAAAGir+Xf4++rjt0="
+											},
+											"name": "operationMode",
+											"visibility": "private",
+											"isStatic": false,
+											"isLeaf": false,
+											"type": "String",
+											"isReadOnly": false,
+											"isOrdered": false,
+											"isUnique": false,
+											"isDerived": false,
+											"aggregation": "none",
+											"isID": false
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAAGir+Xf4++yC9U=",
+											"_parent": {
+												"$ref": "AAAAAAGir+Xf4++rjt0="
+											},
+											"name": "payloadWeight",
+											"visibility": "private",
+											"isStatic": false,
+											"isLeaf": false,
+											"type": "double",
+											"isReadOnly": false,
+											"isOrdered": false,
+											"isUnique": false,
+											"isDerived": false,
+											"aggregation": "none",
+											"isID": false
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAAGir+Xf4++zJtU=",
+											"_parent": {
+												"$ref": "AAAAAAGir+Xf4++rjt0="
+											},
+											"name": "maxAltitude",
+											"visibility": "private",
+											"isStatic": false,
+											"isLeaf": false,
+											"type": "double",
+											"isReadOnly": false,
+											"isOrdered": false,
+											"isUnique": false,
+											"isDerived": false,
+											"aggregation": "none",
+											"isID": false
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAAGir+Xf4++0UcY=",
+											"_parent": {
+												"$ref": "AAAAAAGir+Xf4++rjt0="
+											},
+											"name": "windowStart",
+											"visibility": "private",
+											"isStatic": false,
+											"isLeaf": false,
+											"type": "LocalDateTime",
+											"isReadOnly": false,
+											"isOrdered": false,
+											"isUnique": false,
+											"isDerived": false,
+											"aggregation": "none",
+											"isID": false
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAAGir+Xf4++19Ic=",
+											"_parent": {
+												"$ref": "AAAAAAGir+Xf4++rjt0="
+											},
+											"name": "windowEnd",
+											"visibility": "private",
+											"isStatic": false,
+											"isLeaf": false,
+											"type": "LocalDateTime",
+											"isReadOnly": false,
+											"isOrdered": false,
+											"isUnique": false,
+											"isDerived": false,
+											"aggregation": "none",
+											"isID": false
+										},
+										{
+											"_type": "UMLAttribute",
+											"_id": "AAAAAAGir+Xf4++22iA=",
+											"_parent": {
+												"$ref": "AAAAAAGir+Xf4++rjt0="
+											},
+											"name": "priorityClass",
+											"visibility": "private",
+											"isStatic": false,
+											"isLeaf": false,
+											"type": {
+												"$ref": "AAAAAAGir+Xf4e7GCZs="
+											},
 											"isReadOnly": false,
 											"isOrdered": false,
 											"isUnique": false,

@@ -7,6 +7,7 @@ import dataaccess.CorridorDA;
 import dataaccess.NoFlyZoneDA;
 import dataaccess.FlightPlanDA;
 import dataaccess.ConflictDA;
+import domain.entity.FlightPlanRequest;
 
 import java.io.*;
 import java.util.*;
@@ -31,17 +32,14 @@ public class FlightPlanController {
     private ConflictDA conflictDA;
 
     public FlightPlan submitFlightPlan(FlightPlanRequest request) {
-        // TODO implement here
         return null;
     }
 
     public FlightPlan requestRevision(int planId) {
-        // TODO implement here
         return null;
     }
 
     private void planRoute(FlightPlan plan) {
-        // TODO implement here
     }
 
 }

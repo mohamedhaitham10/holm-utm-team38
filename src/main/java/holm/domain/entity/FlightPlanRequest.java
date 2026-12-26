@@ -1,8 +1,8 @@
-package holm.domain.controller;
+package holm.domain.entity;
 
 import java.time.*;
 import java.util.*;
-import holm.domain.entity.*;
+
 
 public class FlightPlanRequest {
 

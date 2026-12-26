@@ -1,6 +1,4 @@
-package holm.domain.controller;
-
-import domain.entity.PriorityClass;
+package holm.domain.entity;
 
 import java.io.*;
 import java.util.*;

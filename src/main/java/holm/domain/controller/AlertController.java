@@ -67,7 +67,7 @@ public class AlertController {
     }
 
     public List<Alert> history(){ return Database.transaction(alertDA::all); }
-    // Simulator input is deliberately separate from telemetry evaluation.
+
     public void simulate(int id,String mode) {
         Database.transaction(()->{
             var plan=flightPlanDA.findPlan(id);

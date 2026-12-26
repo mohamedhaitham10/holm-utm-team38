@@ -15,12 +15,10 @@ public class Pilot {
     private LocalDate licenseExpiry;
 
     public boolean isLicenseValid(LocalDate onDate) {
-        // TODO implement here
         return false;
     }
 
     public boolean canSupervise(int pilotLoad) {
-        // TODO implement here
         return false;
     }
 

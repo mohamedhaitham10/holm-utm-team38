@@ -21,7 +21,6 @@ public class NoFlyZone {
     private LocalDateTime endTime;
 
     public boolean contains(double latitude, double longitude) {
-        // TODO implement here
         return false;
     }
 

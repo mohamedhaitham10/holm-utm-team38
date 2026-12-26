@@ -27,19 +27,15 @@ public class Alert {
     private UserAccount handledBy;
 
     public Alert(FlightPlan plan, Deviation deviation) {
-        // TODO implement here
     }
 
     public void warnNearby(List<FlightPlan> plans) {
-        // TODO implement here
     }
 
     public void acknowledge(UserAccount user, LocalDateTime now) {
-        // TODO implement here
     }
 
     public void resolve(LocalDateTime now) {
-        // TODO implement here
     }
 
 }

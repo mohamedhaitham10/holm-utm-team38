@@ -26,27 +26,22 @@ public class AlertController {
     private UserAccountDA userAccountDA;
 
     public List<Alert> checkFlights(LocalDateTime now) {
-        // TODO implement here
         return null;
     }
 
     public Alert getAlert(int alertId) {
-        // TODO implement here
         return null;
     }
 
     public Alert acknowledgeAlert(int alertId, int userId) {
-        // TODO implement here
         return null;
     }
 
     public Alert resolveAlert(int alertId) {
-        // TODO implement here
         return null;
     }
 
     public Incident orderLanding(int alertId) {
-        // TODO implement here
         return null;
     }
 

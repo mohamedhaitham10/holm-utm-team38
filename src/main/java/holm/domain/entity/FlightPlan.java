@@ -2,7 +2,7 @@ package holm.domain.entity;
 
 import java.time.*;
 import java.util.*;
-import holm.domain.controller.FlightPlanRequest;
+
 
 public class FlightPlan {
 

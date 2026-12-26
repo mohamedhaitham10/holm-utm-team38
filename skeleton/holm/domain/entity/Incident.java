@@ -19,7 +19,6 @@ public class Incident {
     private List<FlightPlan> involvedPlans;
 
     public Incident(FlightPlan plan, String severity, String description) {
-        // TODO implement here
     }
 
 }
