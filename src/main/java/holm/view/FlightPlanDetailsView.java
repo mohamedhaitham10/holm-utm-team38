@@ -7,14 +7,13 @@ import static holm.view.Presentation.*;
 import holm.domain.entity.*;
 
 public class FlightPlanDetailsView {
-
     public void displayApproval(FlightPlan plan) {
-        output=planData(plan);
+        output = planData(plan);
     }
 
     public void displayRejection(FlightPlan plan) {
-        planId=plan.getPlanId();
-        output=planData(plan);
+        planId = plan.getPlanId();
+        output = planData(plan);
     }
 
     public void requestRevision() {
@@ -24,7 +23,8 @@ public class FlightPlanDetailsView {
     Object output;
     int planId;
     private final FlightPlanForm form;
-    FlightPlanDetailsView(FlightPlanForm form){this.form=form;}
 
+    FlightPlanDetailsView(FlightPlanForm form) {
+        this.form = form;
+    }
 }
-
