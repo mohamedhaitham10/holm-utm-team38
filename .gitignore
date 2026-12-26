@@ -1,0 +1,12 @@
+/out/
+/target/
+/data/
+*.class
+*.log
+.env
+.idea/
+.vscode/
+*.iml
+/lib/mysql*.jar
+/lib/h2*.jar
+/runtime/

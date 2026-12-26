@@ -1,0 +1,20 @@
+{
+  "name": "staruml.java",
+  "title": "Java",
+  "description": "Java code generation and reverse engineering.",
+  "homepage": "https://github.com/staruml/staruml-java",
+  "issues": "https://github.com/staruml/staruml-java/issues",
+  "keywords": [
+    "java"
+  ],
+  "version": "0.9.7",
+  "author": {
+    "name": "Minkyu Lee",
+    "email": "niklaus.lee@gmail.com",
+    "url": "https://github.com/niklauslee"
+  },
+  "license": "MIT",
+  "engines": {
+    "staruml": ">=6.0.0"
+  }
+}
